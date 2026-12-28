@@ -1,0 +1,4 @@
+# This branch contains the download guide only. Upload binaries as Release assets.
+*
+!.gitignore
+!README.md
